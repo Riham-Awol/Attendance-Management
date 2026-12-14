@@ -342,3 +342,11 @@ Per punch: time, coordinates, GPS accuracy, distance from the office, which
 office, IP address and browser user-agent. Tell your staff that, and check
 what your local law requires — location data about employees is regulated in
 many countries.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
