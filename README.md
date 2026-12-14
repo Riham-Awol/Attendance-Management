@@ -1,5 +1,14 @@
+<div align="center">
+
 # weTech Attendance Management
 
+**Geofenced attendance system: staff check in and out only when they're at the office, and admins get live reports.**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+</div>
+
+---
 **weTech Attendance Management** — a geofenced attendance system for a single
 office (or several). Staff check in
 and out from their phone; the app only accepts a punch made inside an office
